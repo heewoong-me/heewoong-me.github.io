@@ -48,7 +48,7 @@ jobs:
       - name: Setup Ruby 💎
         uses: ruby/setup-ruby@v1
         with:
-          ruby-version: "3.3.5"
+          ruby-version: "3.3" # latest 3.3.x; exact patch versions disappear when ubuntu-latest moves to a new image
           bundler-cache: true
       - name: Install and Build 🔧
         run: |
