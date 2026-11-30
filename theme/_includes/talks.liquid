@@ -1,0 +1,16 @@
+{% assign talks = site.data.talks %}
+<div class="talks">
+  <table class="table table-sm table-borderless">
+    {% for item in talks %}
+      <tr>
+        <td class="p-0 pr-2 font-weight-bold" style="width: 20%; vertical-align: top;">{{ item.date }}</td>
+        <td class="p-0 pl-2" style="vertical-align: top;">
+          <div>{% if item.url %}<a href="{{ item.url }}">{{ item.venue }}</a>{% else %}{{ item.venue }}{% endif %}</div>
+          {% if item.title %}
+            <div style="margin-top: 5px; margin-bottom: 0; font-size: 0.95rem; color: black;">{{ item.title }}</div>
+          {% endif %}
+        </td>
+      </tr>
+    {% endfor %}
+  </table>
+</div>
